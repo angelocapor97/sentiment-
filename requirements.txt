@@ -1,0 +1,5 @@
+transformers
+Pytorch
+pandas
+matplotlib
+streamlit
